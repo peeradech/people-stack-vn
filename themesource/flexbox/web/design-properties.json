@@ -1,0 +1,103 @@
+{
+    "DivContainer": [{
+            "name": "Turn on Flexbox",
+            "type": "Toggle",
+            "description": "Activate css flexbox on container",
+            "class": "displayflex"
+        },
+        {
+            "name": "Flex direction",
+            "type": "Dropdown",
+            "description": "Row or column",
+            "options": [{
+                    "name": "Row",
+                    "class": "flex-row"
+                },
+                {
+                    "name": "Row reverse",
+                    "class": "flex-rowreverse"
+                },
+                {
+                    "name": "Column",
+                    "class": "flex-column"
+                },
+                {
+                    "name": "Column reverse",
+                    "class": "flex-columnreverse"
+                }
+            ]
+        },
+        {
+            "name": "Flex justify",
+            "type": "Dropdown",
+            "description": "Distribution of items in container",
+            "options": [{
+                    "name": "Start",
+                    "class": "flexstart"
+                },
+                {
+                    "name": "End",
+                    "class": "flexend"
+                },
+                {
+                    "name": "Space evenly",
+                    "class": "spaceevenly"
+                },
+                {
+                    "name": "Space between",
+                    "class": "spacebetween"
+                }
+            ]
+        },
+        {
+            "name": "Flex align",
+            "type": "Dropdown",
+            "description": "Aligment of items in container",
+            "options": [{
+                    "name": "Start",
+                    "class": "alignstart"
+                },
+                {
+                    "name": "End",
+                    "class": "alignend"
+                },
+                {
+                    "name": "Center",
+                    "class": "aligncenter"
+                },
+                {
+                    "name": "Stretch items",
+                    "class": "alignstretch"
+                }
+            ]
+        },
+        {
+            "name": "Flex gap",
+            "type": "Dropdown",
+            "description": "Aligment of items in container",
+            "options": [{
+                    "name": "Small",
+                    "class": "gapsm"
+                },
+                {
+                    "name": "Medium",
+                    "class": "gapmd"
+                },
+                {
+                    "name": "Large",
+                    "class": "gaplg"
+                },
+                {
+                    "name": "Extra large",
+                    "class": "gapxl"
+                }
+            ]
+        },
+        {
+            "name": "Flex width 100%",
+            "type": "Toggle",
+            "description": "Force container to fill space horizontally",
+            "class": "width100"
+        }
+    ]
+}

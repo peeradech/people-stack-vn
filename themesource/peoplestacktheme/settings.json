@@ -1,0 +1,25 @@
+{
+    "excludes": {
+        "Atlas_Core": {
+            "layouts": true
+        },
+        "DeepLink": {
+            "layouts": true
+        },
+        "EmailTemplate": {
+            "layouts": true
+        },
+        "Encryption": {
+            "layouts": true
+        },
+        "ExcelImporter": {
+            "layouts": true
+        },
+        "MxModelReflection": {
+            "layouts": true
+        },
+        "OIDC": {
+            "layouts": true
+        }
+    }
+}

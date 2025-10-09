@@ -1,0 +1,78 @@
+@import '../../../theme/web/custom-variables';
+// Classes for custom design-properties.json container styling
+.displayflex {
+    display: flex;
+}
+
+.flex-row {
+    flex-direction: row;
+}
+
+.flex-rowreverse {
+    flex-direction: row-reverse;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.flex-columnreverse {
+    flex-direction: column-reverse;
+}
+
+.flexstart {
+    justify-content: flex-start;
+}
+
+.flexend {
+    justify-content: flex-end;
+}
+
+.spaceevenly {
+    justify-content: space-evenly;
+}
+
+.flexcenter {
+    justify-content: center;
+}
+
+.spacebetween {
+    justify-content: space-between;
+}
+
+.width100 {
+    width: 100%;
+}
+
+.alignstart {
+    align-items: flex-start;
+}
+
+.alignend {
+    align-items: flex-end;
+}
+
+.aligncenter {
+    align-items: center;
+}
+
+.alignstretch {
+    align-items: stretch;
+}
+
+.gapsm {
+    gap: 8px;
+}
+
+.gapmd {
+    gap: 16px;
+}
+
+.gaplg {
+    gap: 24px;
+}
+
+.gapxl {
+    gap: 36px;
+}
+

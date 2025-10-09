@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<title>Agent Online</title>
+<script src="https://static.line-scdn.net/liff/edge/2.1/sdk.js"></script>
+</head>
+<body dir="ltr">
+	<form id="liff" name="liff" method="POST" action="../liff/">
+		<input id="userId" name="userId" type="text" value="" />
+	</form>
+</body>
+
+<script>
+	window.onload = function(e) {
+		//todo request riff id
+		xmlhttp = new XMLHttpRequest();
+		var url = "../rest/lineservice/v1";
+		xmlhttp.open("POST", url, true);
+		xmlhttp.setRequestHeader("Content-type", "application/json");
+		xmlhttp.onreadystatechange = function () { //Call a function when the state changes.
+			if (xmlhttp.readyState == 4 && xmlhttp.status == 200) {
+				alert(xmlhttp.responseText);
+			}
+		}
+		initializeLiff("{LIFFID}");
+	};
+
+    function initializeLiff(myLiffId) {
+		liff.init({liffId: myLiffId}).then(() => {
+		liff.getProfile().then(function(profile) {
+				//xmlhttp.send(profile);
+				document.getElementById("userId").value = userId;
+			}).catch(function(error) {
+				//window.alert('Error getting profile: ' + error);
+				liff.login();
+			});
+		})
+		.catch((err) => {
+			//alert("error : " + err);
+			console.log('Error: ' + err);
+		});
+	}
+
+  </script>
+
+
+</html>
