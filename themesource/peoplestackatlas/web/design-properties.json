@@ -1,0 +1,170 @@
+{
+    "Widget": [],
+    "Button": [
+        {
+            "name": "Color Button",
+            "type": "Dropdown",
+            "description": "Color of the buttons",
+            "options": [
+                {
+                    "name": "Blue gradient",
+                    "class": "btn-blue-gradient"
+                },
+                {
+                    "name": "Green gradient",
+                    "class": "btn-green-gradient"
+                },
+                {
+                    "name": "Orange gradient",
+                    "class": "btn-orange-gradient"
+                },
+                {
+                    "name": "Red gradient",
+                    "class": "btn-red-gradient"
+                },
+                {
+                    "name": "Blue plain",
+                    "class": "btn-blue-plain"
+                },
+                {
+                    "name": "Green plain",
+                    "class": "btn-green-plain"
+                },
+                {
+                    "name": "Red plain",
+                    "class": "btn-red-plain"
+                },
+                {
+                    "name": "Purple outline",
+                    "class": "btn-pruple-outline"
+                }
+            ]
+        },
+        {
+            "name": "Color Button INS",
+            "type": "Dropdown",
+            "description": "Color of the buttons",
+            "options": [
+                {
+                    "name": "Blue INS",
+                    "class": "btn-blue-ins"
+                },
+                {
+                    "name": "Green INS",
+                    "class": "btn-green-ins"
+                },
+                {
+                    "name": "Rose INS",
+                    "class": "btn-rose-ins"
+                },
+                {
+                    "name": "Grey Border INS",
+                    "class": "btn-greyBorder-ins"
+                }
+            ]
+        }
+    ],
+    "DynamicText": [
+        {
+            "name": "Size",
+            "type": "Dropdown",
+            "description": "Make the text smaller or larger.",
+            "options": [
+                {
+                    "name": "Small",
+                    "class": "text-small"
+                },
+                {
+                    "name": "Large",
+                    "class": "text-large"
+                },
+                {
+                    "name": "14px",
+                    "class": "text-14"
+                },
+                {
+                    "name": "16px",
+                    "class": "text-16"
+                },
+                {
+                    "name": "18px",
+                    "class": "text-18"
+                },
+                {
+                    "name": "20px",
+                    "class": "text-20"
+                },
+                {
+                    "name": "24px",
+                    "class": "text-24"
+                }
+            ]
+        },
+        {
+            "name": "Color Text",
+            "type": "Dropdown",
+            "description": "Change the color of text.",
+            "options": [
+                {
+                    "name": "Purple",
+                    "class": "text-purple"
+                },
+                {
+                    "name": "Dark",
+                    "class": "text-dark"
+                },
+                {
+                    "name": "default",
+                    "class": "text-default-color"
+                },
+                {
+                    "name": "Grey",
+                    "class": "text-grey"
+                },
+                {
+                    "name": "Light Grey",
+                    "class": "text-light-grey"
+                }
+            ]
+        },
+        {
+            "name": "Color Text-Ins",
+            "type": "Dropdown",
+            "description": "Change the color of text.",
+            "options": [
+                {
+                    "name": "Purple",
+                    "class": "text-purple"
+                },
+                {
+                    "name": "Dark",
+                    "class": "text-dark"
+                },
+                {
+                    "name": "default",
+                    "class": "text-default-color"
+                },
+                {
+                    "name": "Grey",
+                    "class": "text-grey"
+                },
+                {
+                    "name": "Light Grey",
+                    "class": "text-light-grey"
+                },
+                {
+                    "name": "Blue",
+                    "class": "text-blue"
+                },
+                {
+                    "name": "Green",
+                    "class": "text-green"
+                },
+                {
+                    "name": "Purple ins",
+                    "class": "text-purple-ins"
+                }
+            ]
+        }
+    ]
+}
